@@ -8,6 +8,7 @@ This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Fr
 The addon comes prebuilt with your CDP Studio toolchains. This source is provided as an example to help writing simple Custom IOServer addons for CDP Framework.
 
 To open this library project in CDP Studio gpiopinio.pro must be edited by adding:
+
 CDPVERSION = 4.3
 
 as the first line in the file.
