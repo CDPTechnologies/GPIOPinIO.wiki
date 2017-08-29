@@ -5,4 +5,5 @@ Welcome to the GPIOPinIO wiki!
 The object of this library project is to use GPIO on for example Raspberry Pi using Linux syncfs.
   
 This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Framework to implement a generic addon.
+The addon comes prebuilt with your CDP Studio toolchains. This source is provided as an example to help writing simple Custom IOServer addons for CDP Framework.
 
