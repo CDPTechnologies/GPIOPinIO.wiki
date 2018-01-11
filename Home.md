@@ -9,7 +9,7 @@ The addon comes prebuilt with your CDP Studio toolchains. This source is provide
 
 To open this library project in CDP Studio gpiopinio.pro must be edited by adding:
 
-CDPVERSION = 4.3
+CDPVERSION = 4.4
 
 as the first line in the file.
 
